@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h1 class="h3">Welcome, {{ user.name }}</h1>
+<p>{{ user.get_role_display }} · charts show historical data</p>
+<form method="get">{{ form.as_div }}<button class="btn btn-success my-3">Show charts</button></form>
+{% for c in charts %}
+  <h2 class="h5">{{ c.kind|title }}</h2>
+  {% if c.rows %}<canvas data-rows="{{ c.kind }}"></canvas>
+    {% if c.kind == "climate" %}{{ c.rows|json_script:"climate" }}{% else %}{{ c.rows|json_script:"noise" }}{% endif %}
+  {% elif form.is_valid %}<p>No data for this period.</p>{% else %}<p class="text-muted">Choose a location and period.</p>{% endif %}
+{% endfor %}
+{% endblock %}
+{% block scripts %}{% include "env/chart.html" %}{% endblock %}
