@@ -1,7 +1,7 @@
 # AI-Climate-Noise-Pollution-System
 AI-Based Climate and Noise Pollution Analysis System (FYP, BSSE).
 
-**Status:** Sprint 1 (register, log in, roles, basic dashboard). Later features are not built yet.
+**Status:** Sprints 1 to 3 are coded and pass 22 automated tests; team review pending. Sprint 4 is not built. `sample_data/` holds made-up demo data, not measurements. `sample_dataset.csv` uses other column names and cannot be imported as it is.
 Plan and Jira entries: [docs/PROJECT_PLAN.md](docs/PROJECT_PLAN.md)
 
 ## Run on Windows (PowerShell)
@@ -22,3 +22,8 @@ Open http://127.0.0.1:8000. On macOS/Linux use `source .venv/bin/activate` and `
 SQLite is used by default. For PostgreSQL, `pip install "psycopg[binary]"` and set
 `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_HOST`, `POSTGRES_PORT`.
 Never commit passwords or keys.
+
+## Upload
+Use `git push origin main`. The website file uploader can drop folders.
+
+Diagrams: docs/diagrams.md. SQL: database/schema.sql.
