@@ -1,0 +1,5 @@
+location,recorded_at,temperature,humidity,noise_db
+Lahore,2026-01-01 08:00:00,18.5,62,42
+Lahore,2026-01-01 12:00:00,23.0,48,67
+Lahore,2026-01-01 18:00:00,20.2,55,85
+Kasur,2026-01-02 09:00:00,19.1,60,35
